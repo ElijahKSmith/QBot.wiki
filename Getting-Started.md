@@ -14,9 +14,8 @@ Bot/
 +-- README.md
 
 ```
-6. Set your region, language, and prefix in the remaining fields of the config if you want them to be different than the defaults. The language selector currently only affects champion/item/spell text.
+6. Set your region and prefix in the remaining fields of the config if you want them to be different than the defaults.
 - Currently supported regions: `['br', 'eun', 'euw', 'jp', 'kr', 'lan', 'las', 'na', 'oce', 'tr', 'ru']`
-- Currently supported languages: `['cs_CZ', 'de_DE', 'el_GR', 'en_AU', 'en_GB', 'en_PH', 'en_SG', 'en_US', 'es_AR', 'es_ES', 'es_MX', 'fr_FR', 'hu_HU', 'it_IT', 'ja_JP', 'ko_KR', 'pl_PL', 'pt_BR', 'ro_RO', 'ru_RU', 'th_TH', 'tr_TR', 'vn_VN', 'zh_CN', 'zh_MY', 'zh_TW']`
 7. Run the bot with `python3 main.py`. If you see Brand's champion selection quote in the console, you're good to go!
 
 If you have any issues with the bot after following these instructions then please [join the Discord server](https://discord.gg/g6nr4yu) for support! Please do not use the GitHub issue system for support queries.
